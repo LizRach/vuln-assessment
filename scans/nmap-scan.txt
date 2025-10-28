@@ -1,0 +1,54 @@
+# Nmap 7.95 scan initiated Tue Oct 28 15:04:40 2025 as: /usr/lib/nmap/nmap --privileged -A -T4 -oN scans/nmap-scan.txt 192.168.1.113
+Warning: 192.168.1.113 giving up on port because retransmission cap hit (6).
+Nmap scan report for 192.168.1.113
+Host is up (0.013s latency).
+Not shown: 972 closed tcp ports (reset)
+PORT      STATE    SERVICE         VERSION
+84/tcp    filtered ctf
+106/tcp   filtered pop3pw
+135/tcp   open     msrpc           Microsoft Windows RPC
+139/tcp   open     netbios-ssn     Microsoft Windows netbios-ssn
+340/tcp   filtered unknown
+366/tcp   filtered odmr
+445/tcp   open     microsoft-ds?
+514/tcp   filtered shell
+902/tcp   open     ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+912/tcp   open     vmware-auth     VMware Authentication Daemon 1.0 (Uses VNC, SOAP)
+1046/tcp  filtered wfremotertm
+1117/tcp  filtered ardus-mtrns
+2008/tcp  filtered conf
+2111/tcp  filtered kx
+2222/tcp  filtered EtherNetIP-1
+3878/tcp  filtered fotogcad
+3995/tcp  filtered iss-mgmt-ssl
+5003/tcp  filtered filemaker
+5225/tcp  filtered hp-server
+5431/tcp  filtered park-agent
+5859/tcp  filtered wherehoo
+7103/tcp  filtered unknown
+7443/tcp  filtered oracleas-https
+9878/tcp  filtered kca-service
+35500/tcp filtered unknown
+49163/tcp filtered unknown
+50300/tcp filtered unknown
+52869/tcp filtered unknown
+Aggressive OS guesses: Microsoft Windows XP SP3 or Windows 7 or Windows Server 2012 (96%), Microsoft Windows XP SP3 (93%), DD-WRT v24-sp2 (Linux 2.4.37) (92%), Actiontec MI424WR-GEN3I WAP (91%), VMware Player virtual NAT device (91%), Linux 3.2 (89%), Linux 4.4 (89%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-security-mode: 
+|   3:1:1: 
+|_    Message signing enabled but not required
+| smb2-time: 
+|   date: 2025-10-28T19:05:52
+|_  start_date: N/A
+
+TRACEROUTE (using port 16000/tcp)
+HOP RTT      ADDRESS
+1   1.71 ms  192.168.245.2
+2   17.17 ms 192.168.1.113
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Oct 28 15:06:03 2025 -- 1 IP address (1 host up) scanned in 83.87 seconds
